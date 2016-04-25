@@ -1,0 +1,1 @@
+Welcome to the [PyCut wiki](https://github.com/jflory7/PyCut/wiki)! This wiki is the central information hub for PyCut, where you can learn more about what it attempts to accomplish, how to build and run the game, and more.
