@@ -36,9 +36,11 @@ Otherwise, if you want to distribute the game onto a regular computer, run this 
 
 ## On an XO
 
-`$ ./setup.py genpot`
-`$ ./setup.py build`
-`$ ./setup.py install`
+```
+$ ./setup.py genpot
+$ ./setup.py build
+$ ./setup.py install
+```
 
 If you want to distribute the game onto another XO, execute this command.
 
