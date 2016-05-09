@@ -1,4 +1,4 @@
-This page has detailed instructions on how to compile, build, and run PyCut. This could be for either a personal device or for an XO laptop.
+This page has detailed instructions on how to compile, build, and run PyCut. This could be for either a personal device or for an XO laptop. If you are looking for a pre-built version of the game to use on an XO laptop, please refer to [activities.sugarlabs.org](https://activities.sugarlabs.org/en-US/sugar/addon/4790/).
 
 
 # Getting started
