@@ -76,10 +76,10 @@ If you want to distribute the game onto another XO, execute this command.
 
 ##Install Pygames
 * Download .whl file : http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame
-* Make sure there version is cp27 NOT cp34
+* Make sure there version matches your python version (cp27 NOT cp34)
 * Naviage to folder where it's downloaded 
 * Run pip install <FILE-NAME-HERE>
-* Pip install pygame-1.9.2-cp27-cp27m-win32.whl
+* Example: pip install pygame-1.9.2-cp27-cp27m-win32.whl
 * If you get ‘not supported wheel’ warning you have the wrong version of pygame 
 
 * Here is a good walkthough if needed for installing pygame: https://www.webucator.com/blog/2015/03/installing-the-windows-64-bit-version-of-pygame/
