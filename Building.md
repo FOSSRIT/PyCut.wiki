@@ -47,6 +47,9 @@ If you want to distribute the game onto another XO, execute this command.
 `$ ./setup.py dist_xo`
 
 
+***
+
+
 #Install / Run Game For Beginners - Windows 
 
 ##Install Python 2.7 
